@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Flow",
+  "description": "An interactive, beautiful, customizable live wallpaper featuring particle cascades, energy wave fields, and reactive touch ripple simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
